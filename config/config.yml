@@ -1,0 +1,12 @@
+models:
+  - type: main
+    engine: google_genai
+    model: gemini-2.5-flash-lite
+
+rails:
+  input:
+    flows:
+      - check_jailbreak
+      - check_off_topic
+  output:
+    flows: []
